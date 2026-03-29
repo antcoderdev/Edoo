@@ -7,7 +7,7 @@ export interface AppLink {
   icon?: string;
 }
 
-export interface TechGiant {
+export interface CategoryItem {
   id: string;
   name: string;
   logo: string;
@@ -15,4 +15,13 @@ export interface TechGiant {
   country: string;
   history: string;
   apps: AppLink[];
+}
+
+export type DomainType = "tech" | "countries" | "sports" | "people";
+
+export interface Domain {
+  id: DomainType;
+  label: string;
+  icon: string;
+  description: string;
 }

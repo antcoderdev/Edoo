@@ -1,6 +1,33 @@
-import { TechGiant } from "./types";
+import { CategoryItem, Domain } from "./types";
 
-export const TECH_GIANTS: TechGiant[] = [
+export const DOMAINS: Domain[] = [
+  { 
+    id: "tech", 
+    label: "Outils Tech", 
+    icon: "Zap", 
+    description: "Les géants de la technologie et leurs services numériques." 
+  },
+  { 
+    id: "countries", 
+    label: "Pays Influents", 
+    icon: "Globe", 
+    description: "Accès direct aux portails gouvernementaux des nations majeures." 
+  },
+  { 
+    id: "sports", 
+    label: "Clubs de Sport", 
+    icon: "Trophy", 
+    description: "Les plus grands clubs et organisations sportives mondiales." 
+  },
+  { 
+    id: "people", 
+    label: "Hommes Influents", 
+    icon: "Users", 
+    description: "Les figures les plus marquantes : richesse, sagesse et popularité." 
+  }
+];
+
+export const TECH_DATA: CategoryItem[] = [
   {
     id: "google",
     name: "Google",
@@ -339,5 +366,414 @@ export const TECH_GIANTS: TechGiant[] = [
       { id: "mis-web", name: "Mistral AI", url: "https://mistral.ai", description: "IA générative européenne", category: "AI", icon: "https://mistral.ai/favicon.ico" },
       { id: "mis-chat", name: "Le Chat", url: "https://chat.mistral.ai", description: "Assistant IA conversationnel", category: "AI", icon: "https://chat.mistral.ai/favicon.ico" },
     ]
+  },
+  {
+    id: "tsmc",
+    name: "TSMC",
+    logo: "https://www.tsmc.com/favicon.ico",
+    color: "#000000",
+    country: "Taïwan",
+    history: "Fondée en 1987, TSMC est la plus grande fonderie de semi-conducteurs au monde, produisant les puces les plus avancées pour Apple, NVIDIA et bien d'autres.",
+    apps: [
+      { id: "tsmc-web", name: "TSMC Official", url: "https://www.tsmc.com", description: "Leader mondial des semi-conducteurs", category: "Hardware", icon: "https://www.tsmc.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "asml",
+    name: "ASML",
+    logo: "https://www.asml.com/favicon.ico",
+    color: "#002244",
+    country: "Pays-Bas",
+    history: "ASML est le seul fabricant au monde de machines de lithographie EUV, indispensables à la fabrication des puces les plus performantes du marché.",
+    apps: [
+      { id: "asml-web", name: "ASML Official", url: "https://www.asml.com", description: "Lithographie pour semi-conducteurs", category: "Hardware", icon: "https://www.asml.com/favicon.ico" },
+    ]
   }
 ];
+
+export const COUNTRIES_DATA: CategoryItem[] = [
+  {
+    id: "usa",
+    name: "États-Unis",
+    logo: "https://www.whitehouse.gov/wp-content/uploads/2021/01/favicon.ico",
+    color: "#002868",
+    country: "Amérique du Nord",
+    history: "Première puissance mondiale, les États-Unis disposent d'un écosystème numérique gouvernemental très avancé pour servir leurs citoyens et le monde.",
+    apps: [
+      { id: "us-whitehouse", name: "White House", url: "https://www.whitehouse.gov", description: "Site officiel de la Maison Blanche", category: "Government", icon: "https://www.whitehouse.gov/favicon.ico" },
+      { id: "us-gov", name: "USA.gov", url: "https://www.usa.gov", description: "Portail officiel du gouvernement", category: "Government", icon: "https://www.usa.gov/favicon.ico" },
+      { id: "us-state", name: "State Department", url: "https://www.state.gov", description: "Affaires étrangères", category: "Diplomacy", icon: "https://www.state.gov/favicon.ico" },
+      { id: "us-nasa", name: "NASA", url: "https://www.nasa.gov", description: "Agence spatiale", category: "Science", icon: "https://www.nasa.gov/favicon.ico" },
+    ]
+  },
+  {
+    id: "france",
+    name: "France",
+    logo: "https://www.gouvernement.fr/favicon.ico",
+    color: "#002395",
+    country: "Europe",
+    history: "La France a entrepris une transformation numérique massive de ses services publics, centralisant l'accès aux droits et démarches administratives.",
+    apps: [
+      { id: "fr-gov", name: "Gouvernement.fr", url: "https://www.gouvernement.fr", description: "Portail du Gouvernement", category: "Government", icon: "https://www.gouvernement.fr/favicon.ico" },
+      { id: "fr-sp", name: "Service-Public.fr", url: "https://www.service-public.fr", description: "Le site officiel de l'administration", category: "Services", icon: "https://www.service-public.fr/favicon.ico" },
+      { id: "fr-elysee", name: "Élysée", url: "https://www.elysee.fr", description: "Présidence de la République", category: "Government", icon: "https://www.elysee.fr/favicon.ico" },
+      { id: "fr-francefr", name: "France.fr", url: "https://www.france.fr", description: "Tourisme et culture", category: "Tourism", icon: "https://www.france.fr/favicon.ico" },
+    ]
+  },
+  {
+    id: "china",
+    name: "Chine",
+    logo: "http://www.gov.cn/favicon.ico",
+    color: "#EE1C25",
+    country: "Asie",
+    history: "Deuxième puissance économique mondiale, la Chine utilise le numérique comme un pilier central de sa gouvernance et de son développement technologique.",
+    apps: [
+      { id: "cn-gov", name: "Gov.cn", url: "http://www.gov.cn", description: "Portail du Conseil d'État", category: "Government", icon: "http://www.gov.cn/favicon.ico" },
+      { id: "cn-mfa", name: "MFA China", url: "https://www.mfa.gov.cn", description: "Ministère des Affaires Étrangères", category: "Diplomacy", icon: "https://www.mfa.gov.cn/favicon.ico" },
+    ]
+  },
+  {
+    id: "uk",
+    name: "Royaume-Uni",
+    logo: "https://www.gov.uk/favicon.ico",
+    color: "#00247D",
+    country: "Europe",
+    history: "Le Royaume-Uni est pionnier dans le concept de 'Government as a Platform' avec son portail GOV.UK, référence mondiale en UX publique.",
+    apps: [
+      { id: "uk-gov", name: "GOV.UK", url: "https://www.gov.uk", description: "Services et informations publics", category: "Government", icon: "https://www.gov.uk/favicon.ico" },
+      { id: "uk-parliament", name: "UK Parliament", url: "https://www.parliament.uk", description: "Site officiel du Parlement", category: "Government", icon: "https://www.parliament.uk/favicon.ico" },
+      { id: "uk-nhs", name: "NHS", url: "https://www.nhs.uk", description: "Service National de Santé", category: "Health", icon: "https://www.nhs.uk/favicon.ico" },
+    ]
+  },
+  {
+    id: "russia",
+    name: "Russie",
+    logo: "http://gov.ru/favicon.ico",
+    color: "#D52B1E",
+    country: "Europe/Asie",
+    history: "Plus grand pays du monde par sa superficie, la Russie est une superpuissance énergétique, premier exportateur mondial de gaz naturel et acteur majeur des ressources minérales.",
+    apps: [
+      { id: "ru-gov", name: "Gov.ru", url: "http://gov.ru", description: "Portail officiel du gouvernement", category: "Government", icon: "http://gov.ru/favicon.ico" },
+      { id: "ru-kremlin", name: "Kremlin", url: "http://kremlin.ru", description: "Présidence de la Fédération de Russie", category: "Government", icon: "http://kremlin.ru/favicon.ico" },
+    ]
+  },
+  {
+    id: "saudi-arabia",
+    name: "Arabie Saoudite",
+    logo: "https://www.gov.sa/favicon.ico",
+    color: "#006C35",
+    country: "Moyen-Orient",
+    history: "Premier exportateur mondial de pétrole, le Royaume d'Arabie Saoudite est le pilier de l'économie énergétique mondiale et investit massivement dans sa transformation numérique (Vision 2030).",
+    apps: [
+      { id: "sa-gov", name: "GOV.SA", url: "https://www.gov.sa", description: "Portail national unifié", category: "Government", icon: "https://www.gov.sa/favicon.ico" },
+      { id: "sa-mfa", name: "MFA Saudi", url: "https://www.mofa.gov.sa", description: "Ministère des Affaires Étrangères", category: "Diplomacy", icon: "https://www.mofa.gov.sa/favicon.ico" },
+    ]
+  },
+  {
+    id: "brazil",
+    name: "Brésil",
+    logo: "https://www.gov.br/favicon.ico",
+    color: "#009739",
+    country: "Amérique du Sud",
+    history: "Géant agricole et minier, le Brésil est le premier producteur mondial de café et de canne à sucre, et l'un des plus grands exportateurs de minerai de fer.",
+    apps: [
+      { id: "br-gov", name: "Gov.br", url: "https://www.gov.br", description: "Portail du gouvernement brésilien", category: "Government", icon: "https://www.gov.br/favicon.ico" },
+      { id: "br-presidency", name: "Planalto", url: "https://www.gov.br/planalto", description: "Présidence de la République", category: "Government", icon: "https://www.gov.br/favicon.ico" },
+    ]
+  },
+  {
+    id: "australia",
+    name: "Australie",
+    logo: "https://www.australia.gov.au/favicon.ico",
+    color: "#00008B",
+    country: "Océanie",
+    history: "L'Australie est une puissance minière de premier plan, premier producteur mondial de lithium et de minerai de fer, essentielle à la transition énergétique mondiale.",
+    apps: [
+      { id: "au-gov", name: "Australia.gov.au", url: "https://www.australia.gov.au", description: "Portail du gouvernement australien", category: "Government", icon: "https://www.australia.gov.au/favicon.ico" },
+      { id: "au-pm", name: "PM.gov.au", url: "https://www.pm.gov.au", description: "Premier Ministre d'Australie", category: "Government", icon: "https://www.australia.gov.au/favicon.ico" },
+    ]
+  },
+  {
+    id: "drc",
+    name: "RD Congo",
+    logo: "https://www.presidence.cd/favicon.ico",
+    color: "#007FFF",
+    country: "Afrique",
+    history: "La République Démocratique du Congo possède les plus grandes réserves mondiales de cobalt, métal critique indispensable à la fabrication des batteries de voitures électriques et des smartphones.",
+    apps: [
+      { id: "cd-pres", name: "Présidence RDC", url: "https://www.presidence.cd", description: "Site officiel de la Présidence", category: "Government", icon: "https://www.presidence.cd/favicon.ico" },
+      { id: "cd-prim", name: "Primature RDC", url: "https://www.primature.cd", description: "Portail du Premier Ministre", category: "Government", icon: "https://www.presidence.cd/favicon.ico" },
+    ]
+  },
+  {
+    id: "germany",
+    name: "Allemagne",
+    logo: "https://www.bundesregierung.de/favicon.ico",
+    color: "#000000",
+    country: "Europe",
+    history: "Première économie d'Europe, l'Allemagne est une puissance industrielle mondiale, leader dans l'automobile et les machines-outils de haute précision.",
+    apps: [
+      { id: "de-gov", name: "Bundesregierung", url: "https://www.bundesregierung.de", description: "Gouvernement fédéral", category: "Government", icon: "https://www.bundesregierung.de/favicon.ico" },
+      { id: "de-bundestag", name: "Bundestag", url: "https://www.bundestag.de", description: "Parlement allemand", category: "Government", icon: "https://www.bundestag.de/favicon.ico" },
+    ]
+  },
+  {
+    id: "india-gov",
+    name: "Inde",
+    logo: "https://www.india.gov.in/favicon.ico",
+    color: "#FF9933",
+    country: "Asie",
+    history: "Pays le plus peuplé au monde, l'Inde est une puissance technologique et agricole majeure, premier producteur mondial de lait et de légumineuses, et leader des services IT.",
+    apps: [
+      { id: "in-gov", name: "India.gov.in", url: "https://www.india.gov.in", description: "Portail national de l'Inde", category: "Government", icon: "https://www.india.gov.in/favicon.ico" },
+      { id: "in-pmo", name: "PM India", url: "https://www.pmindia.gov.in", description: "Bureau du Premier Ministre", category: "Government", icon: "https://www.india.gov.in/favicon.ico" },
+    ]
+  },
+  {
+    id: "cote-divoire",
+    name: "Côte d'Ivoire",
+    logo: "https://www.gouv.ci/favicon.ico",
+    color: "#FF8200",
+    country: "Afrique",
+    history: "La Côte d'Ivoire est le premier producteur mondial de cacao, fournissant plus de 40% de la production mondiale, et est l'une des économies les plus dynamiques d'Afrique de l'Ouest.",
+    apps: [
+      { id: "ci-gov", name: "Gouv.ci", url: "https://www.gouv.ci", description: "Portail officiel du gouvernement", category: "Government", icon: "https://www.gouv.ci/favicon.ico" },
+      { id: "ci-pres", name: "Présidence", url: "http://www.presidence.ci", description: "Présidence de la République", category: "Government", icon: "https://www.gouv.ci/favicon.ico" },
+    ]
+  },
+  {
+    id: "japan",
+    name: "Japon",
+    logo: "https://www.japan.go.jp/favicon.ico",
+    color: "#BC002D",
+    country: "Asie",
+    history: "Troisième économie mondiale, le Japon est un leader technologique et industriel, notamment dans l'automobile et la robotique de pointe.",
+    apps: [
+      { id: "jp-gov", name: "Japan.go.jp", url: "https://www.japan.go.jp", description: "Portail officiel du Japon", category: "Government", icon: "https://www.japan.go.jp/favicon.ico" },
+      { id: "jp-kantei", name: "Kantei", url: "https://www.kantei.go.jp", description: "Bureau du Premier Ministre", category: "Government", icon: "https://www.japan.go.jp/favicon.ico" },
+    ]
+  },
+  {
+    id: "canada",
+    name: "Canada",
+    logo: "https://www.canada.ca/favicon.ico",
+    color: "#FF0000",
+    country: "Amérique du Nord",
+    history: "Le Canada est une puissance énergétique et minérale majeure, possédant les troisièmes plus grandes réserves de pétrole au monde et étant un leader dans la production d'uranium et de potasse.",
+    apps: [
+      { id: "ca-gov", name: "Canada.ca", url: "https://www.canada.ca", description: "Services et informations publics", category: "Government", icon: "https://www.canada.ca/favicon.ico" },
+    ]
+  },
+  {
+    id: "south-africa",
+    name: "Afrique du Sud",
+    logo: "https://www.gov.za/favicon.ico",
+    color: "#007A4D",
+    country: "Afrique",
+    history: "L'Afrique du Sud est le premier producteur mondial de platine et un acteur majeur de l'or et des diamants, représentant la puissance industrielle du continent africain.",
+    apps: [
+      { id: "za-gov", name: "Gov.za", url: "https://www.gov.za", description: "Portail du gouvernement sud-africain", category: "Government", icon: "https://www.gov.za/favicon.ico" },
+    ]
+  }
+];
+
+export const SPORTS_DATA: CategoryItem[] = [
+  {
+    id: "real-madrid",
+    name: "Real Madrid CF",
+    logo: "https://www.realmadrid.com/favicon.ico",
+    color: "#FEBE10",
+    country: "Espagne",
+    history: "Élu meilleur club du XXe siècle, le Real Madrid est une institution mondiale du football avec un record de victoires en Ligue des Champions.",
+    apps: [
+      { id: "rm-web", name: "Site Officiel", url: "https://www.realmadrid.com", description: "Actualités et billetterie", category: "Football", icon: "https://www.realmadrid.com/favicon.ico" },
+      { id: "rm-tv", name: "Real Madrid TV", url: "https://play.realmadrid.com", description: "Streaming et vidéos", category: "Media", icon: "https://www.realmadrid.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "lakers",
+    name: "LA Lakers",
+    logo: "https://www.nba.com/lakers/favicon.ico",
+    color: "#552583",
+    country: "USA",
+    history: "L'une des franchises les plus titrées de la NBA, les Lakers sont synonymes de 'Showtime' et de légendes du basketball mondial.",
+    apps: [
+      { id: "lak-web", name: "Lakers.com", url: "https://www.nba.com/lakers", description: "Site officiel NBA", category: "Basketball", icon: "https://www.nba.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "ferrari",
+    name: "Scuderia Ferrari",
+    logo: "https://www.ferrari.com/favicon.ico",
+    color: "#EF1A2D",
+    country: "Italie",
+    history: "Symbole de l'excellence automobile italienne, Ferrari est l'écurie la plus ancienne et la plus titrée de l'histoire de la Formule 1.",
+    apps: [
+      { id: "fer-f1", name: "Ferrari F1", url: "https://www.ferrari.com/en-EN/formula1", description: "Écurie de Formule 1", category: "Motorsport", icon: "https://www.ferrari.com/favicon.ico" },
+      { id: "fer-store", name: "Ferrari Store", url: "https://store.ferrari.com", description: "Boutique officielle", category: "Shopping", icon: "https://www.ferrari.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "all-blacks",
+    name: "All Blacks",
+    logo: "https://www.allblacks.com/favicon.ico",
+    color: "#000000",
+    country: "Nouvelle-Zélande",
+    history: "L'équipe nationale de rugby de Nouvelle-Zélande est célèbre pour son Haka et son taux de victoire exceptionnel, dominant le rugby mondial.",
+    apps: [
+      { id: "ab-web", name: "AllBlacks.com", url: "https://www.allblacks.com", description: "Site officiel du rugby NZ", category: "Rugby", icon: "https://www.allblacks.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "fc-barcelona",
+    name: "FC Barcelona",
+    logo: "https://www.fcbarcelona.com/favicon.ico",
+    color: "#A50044",
+    country: "Espagne",
+    history: "L'un des clubs les plus emblématiques au monde, le Barça est célèbre pour son style de jeu et son centre de formation, la Masia.",
+    apps: [
+      { id: "bar-web", name: "Site Officiel", url: "https://www.fcbarcelona.com", description: "Actualités et billetterie", category: "Football", icon: "https://www.fcbarcelona.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "man-united",
+    name: "Manchester United",
+    logo: "https://www.manutd.com/favicon.ico",
+    color: "#DA291C",
+    country: "Royaume-Uni",
+    history: "Les 'Red Devils' sont l'un des clubs les plus populaires et les plus titrés d'Angleterre, avec une histoire riche et une base de fans mondiale.",
+    apps: [
+      { id: "mu-web", name: "ManUtd.com", url: "https://www.manutd.com", description: "Site officiel du club", category: "Football", icon: "https://www.manutd.com/favicon.ico" },
+    ]
+  }
+];
+
+export const PEOPLE_DATA: CategoryItem[] = [
+  {
+    id: "elon-musk",
+    name: "Elon Musk",
+    logo: "https://x.com/favicon.ico",
+    color: "#000000",
+    country: "USA / Afrique du Sud",
+    history: "Entrepreneur visionnaire, Elon Musk a révolutionné les paiements (PayPal), l'automobile (Tesla), l'espace (SpaceX) et les réseaux sociaux (X). Il est l'un des hommes les plus riches et influents au monde.",
+    apps: [
+      { id: "em-tesla", name: "Tesla", url: "https://www.tesla.com", description: "Véhicules électriques et énergie", category: "Company", icon: "https://www.tesla.com/favicon.ico" },
+      { id: "em-spacex", name: "SpaceX", url: "https://www.spacex.com", description: "Exploration spatiale", category: "Company", icon: "https://www.spacex.com/favicon.ico" },
+      { id: "em-x", name: "X (Twitter)", url: "https://x.com", description: "Réseau social mondial", category: "Social", icon: "https://x.com/favicon.ico" },
+      { id: "em-neuralink", name: "Neuralink", url: "https://www.neuralink.com", description: "Interfaces cerveau-machine", category: "Tech", icon: "https://www.neuralink.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "bill-gates",
+    name: "Bill Gates",
+    logo: "https://www.gatesfoundation.org/favicon.ico",
+    color: "#00A4EF",
+    country: "USA",
+    history: "Co-fondateur de Microsoft, Bill Gates a dominé l'informatique personnelle avant de se consacrer à la philanthropie mondiale via sa fondation, luttant contre les maladies et la pauvreté.",
+    apps: [
+      { id: "bg-blog", name: "GatesNotes", url: "https://www.gatesnotes.com", description: "Blog personnel et réflexions", category: "Personal", icon: "https://www.gatesnotes.com/favicon.ico" },
+      { id: "bg-foundation", name: "Gates Foundation", url: "https://www.gatesfoundation.org", description: "Philanthropie mondiale", category: "Organization", icon: "https://www.gatesfoundation.org/favicon.ico" },
+      { id: "bg-microsoft", name: "Microsoft", url: "https://www.microsoft.com", description: "Logiciels et services", category: "Company", icon: "https://www.microsoft.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "warren-buffett",
+    name: "Warren Buffett",
+    logo: "https://www.berkshirehathaway.com/favicon.ico",
+    color: "#003876",
+    country: "USA",
+    history: "Considéré comme l'un des plus grands investisseurs de l'histoire, l'Oracle d'Omaha dirige Berkshire Hathaway et est célèbre pour sa sagesse financière et sa frugalité.",
+    apps: [
+      { id: "wb-berkshire", name: "Berkshire Hathaway", url: "https://www.berkshirehathaway.com", description: "Conglomérat d'investissement", category: "Company", icon: "https://www.berkshirehathaway.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "marcus-aurelius",
+    name: "Marc Aurèle",
+    logo: "https://picsum.photos/seed/marcus/100/100",
+    color: "#8B0000",
+    country: "Empire Romain",
+    history: "Empereur romain et philosophe stoïcien, auteur des 'Pensées pour moi-même'. Il incarne la sagesse au pouvoir et la résilience face à l'adversité.",
+    apps: [
+      { id: "ma-meditations", name: "Meditations (Online)", url: "https://classics.mit.edu/Antoninus/meditations.html", description: "Ses écrits philosophiques", category: "Wisdom", icon: "https://picsum.photos/seed/wisdom/32/32" },
+    ]
+  },
+  {
+    id: "nelson-mandela",
+    name: "Nelson Mandela",
+    logo: "https://www.nelsonmandela.org/favicon.ico",
+    color: "#007A4D",
+    country: "Afrique du Sud",
+    history: "Symbole mondial de la lutte contre l'apartheid et de la réconciliation, Mandela a passé 27 ans en prison avant de devenir le premier président noir d'Afrique du Sud.",
+    apps: [
+      { id: "nm-foundation", name: "Mandela Foundation", url: "https://www.nelsonmandela.org", description: "Héritage et dialogue", category: "Organization", icon: "https://www.nelsonmandela.org/favicon.ico" },
+    ]
+  },
+  {
+    id: "steve-jobs",
+    name: "Steve Jobs",
+    logo: "https://www.apple.com/favicon.ico",
+    color: "#000000",
+    country: "USA",
+    history: "Co-fondateur d'Apple, Steve Jobs était un visionnaire qui a transformé l'informatique, la musique, la téléphonie et l'animation (Pixar) par son obsession du design et de l'innovation.",
+    apps: [
+      { id: "sj-apple", name: "Apple", url: "https://www.apple.com", description: "Innovation technologique", category: "Company", icon: "https://www.apple.com/favicon.ico" },
+      { id: "sj-pixar", name: "Pixar", url: "https://www.pixar.com", description: "Studio d'animation", category: "Company", icon: "https://www.pixar.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "jeff-bezos",
+    name: "Jeff Bezos",
+    logo: "https://www.amazon.com/favicon.ico",
+    color: "#FF9900",
+    country: "USA",
+    history: "Fondateur d'Amazon, il a transformé le commerce mondial. Il dirige également Blue Origin pour l'exploration spatiale et possède le Washington Post.",
+    apps: [
+      { id: "jb-amazon", name: "Amazon", url: "https://www.amazon.com", description: "E-commerce et Cloud", category: "Company", icon: "https://www.amazon.com/favicon.ico" },
+      { id: "jb-blue", name: "Blue Origin", url: "https://www.blueorigin.com", description: "Aérospatiale", category: "Company", icon: "https://www.blueorigin.com/favicon.ico" },
+      { id: "jb-post", name: "Washington Post", url: "https://www.washingtonpost.com", description: "Journalisme", category: "Media", icon: "https://www.washingtonpost.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "mark-zuckerberg",
+    name: "Mark Zuckerberg",
+    logo: "https://www.facebook.com/favicon.ico",
+    color: "#0668E1",
+    country: "USA",
+    history: "Fondateur de Facebook (Meta), il a redéfini la communication sociale mondiale et se concentre désormais sur le métavers et l'IA.",
+    apps: [
+      { id: "mz-meta", name: "Meta", url: "https://about.meta.com", description: "Technologies sociales", category: "Company", icon: "https://www.facebook.com/favicon.ico" },
+      { id: "mz-chan", name: "Chan Zuckerberg", url: "https://chanzuckerberg.com", description: "Initiative philanthropique", category: "Organization", icon: "https://chanzuckerberg.com/favicon.ico" },
+    ]
+  },
+  {
+    id: "bernard-arnault",
+    name: "Bernard Arnault",
+    logo: "https://www.lvmh.fr/favicon.ico",
+    color: "#000000",
+    country: "France",
+    history: "Président de LVMH, il a bâti le premier empire mondial du luxe, regroupant des marques prestigieuses comme Louis Vuitton, Dior et Moët & Chandon.",
+    apps: [
+      { id: "ba-lvmh", name: "LVMH", url: "https://www.lvmh.fr", description: "Leader mondial du luxe", category: "Company", icon: "https://www.lvmh.fr/favicon.ico" },
+    ]
+  },
+  {
+    id: "oprah-winfrey",
+    name: "Oprah Winfrey",
+    logo: "https://www.oprah.com/favicon.ico",
+    color: "#5C2D91",
+    country: "USA",
+    history: "Animatrice, productrice et philanthrope, Oprah est l'une des femmes les plus influentes au monde, connue pour son impact culturel et son empathie.",
+    apps: [
+      { id: "ow-web", name: "Oprah.com", url: "https://www.oprah.com", description: "Média et inspiration", category: "Personal", icon: "https://www.oprah.com/favicon.ico" },
+      { id: "ow-own", name: "OWN Network", url: "https://www.oprah.com/app/own-tv.html", description: "Chaîne de télévision", category: "Media", icon: "https://www.oprah.com/favicon.ico" },
+    ]
+  }
+];
+
+export const DATA_BY_DOMAIN: Record<string, CategoryItem[]> = {
+  tech: TECH_DATA,
+  countries: COUNTRIES_DATA,
+  sports: SPORTS_DATA,
+  people: PEOPLE_DATA
+};

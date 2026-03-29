@@ -1,0 +1,23 @@
+{
+  "name": "Edoo - Annuaire Tech & Monde",
+  "short_name": "Edoo",
+  "description": "L'annuaire ultime des services technologiques, pays influents et clubs de sport.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/edoo-icon-192/192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/edoo-icon-512/512/512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
